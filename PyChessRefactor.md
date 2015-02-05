@@ -18,8 +18,8 @@ PyChess needs to be refactored into a more modular structure. A structure that m
 # Gedit and Pidgin plug-in structures
 
 [[Plug-InExample.png]]
-![http://pychess.googlecode.com/svn/wiki/pidgin-arch.png](http://pychess.googlecode.com/svn/wiki/pidgin-arch.png)
+[[pidgin-arch.png]]
 
 # Proposed structure
 
-![http://pychess.googlecode.com/svn/wiki/Diagram1.png](http://pychess.googlecode.com/svn/wiki/Diagram1.png)
+[[Diagram1.png]]
