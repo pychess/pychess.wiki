@@ -7,7 +7,7 @@
 
   * Detailed UCI specifications: http://download.shredderchess.com/div/uci.zip
   * Example of UCI usage: http://wbec-ridderkerk.nl/html/UCIProtocol.html
-  * CECP/XBoard specifications: http://home.hccnet.nl/h.g.muller/engine-intf.html
+  * CECP/XBoard specifications: http://www.gnu.org/software/xboard/engine-intf.html
   * CECP protocol implementation: http://www.open-aurec.com/wbforum/viewtopic.php?f=24&t=51739
   * FICS: http://freechess.org/Help/AllFiles.html
   * FICS bot howto (simple): http://blog.mekk.waw.pl/archives/7-How-to-write-a-FICS-bot-part-I.html
