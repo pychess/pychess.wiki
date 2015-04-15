@@ -19,6 +19,7 @@ Links to download chess engines. (Thanks for glChess peoples to create many debi
 | [Ivanhoe](http://www.chesslogik.com) | [Download](http://users.telenet.be/chesslogik/ivanhoe.htm) |                   |                   |
 | [Robbolito](http://www.chesslogik.com) | [Download](http://users.telenet.be/chesslogik/robbolito.htm) |                   |                   |
 | [Shredder](http://www.shredderchess.com) | [Download](http://www.shredderchess.com/chess-download/free-demo-download/download-shredder-classic-3-linux.html) |                   |                   |
+| [Sjaakii](http://www.eglebbk.dds.nl/program/chess-index.html) | apt-get install sjaakii | [Download](http://www.eglebbk.dds.nl/program/chess-download.html) |                   |
 | [Sjeng](http://sjeng.org) | apt-get install sjeng |                   |                   |
 | [Stockfish](http://www.stockfishchess.com) | apt-get install stockfish | [Download](http://abrok.eu/stockfish/) |                   |
 | [Toga 2](http://www.superchessengine.com/toga_ii.htm) | apt-get install toga2 |                   |                   |
