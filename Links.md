@@ -43,6 +43,7 @@
   * Dark Thought: http://people.csail.mit.edu/heinz/dt/
   * On better null move pruning: http://u.cs.biu.ac.il/~davoudo/pubs/vrfd_null.html
   * GM Larry Kaufman: http://home.comcast.net/~danheisman/Articles/evaluation_of_material_imbalance.htm
+  * Piece values in chess variants: http://www.ke.tu-darmstadt.de/publications/reports/tud-ke-2008-07.pdf
   * CLOP: Confident Local Optimization for Noisy Black-Box Parameter Tuning: http://remi.coulom.free.fr/CLOP/
 # Other
 
