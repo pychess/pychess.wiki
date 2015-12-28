@@ -12,7 +12,7 @@
   * CECP protocol implementation: http://www.open-aurec.com/wbforum/viewtopic.php?f=24&t=51739
   * FICS: http://freechess.org/Help/AllFiles.html
   * FICS bot howto (simple): http://blog.mekk.waw.pl/archives/7-How-to-write-a-FICS-bot-part-I.html
-  * ICC outut formats: http://www6.chessclub.com/resources/icc/formats/
+  * ICC output formats: http://www6.chessclub.com/resources/icc/formats/
   * ICC timestamp: http://www6.chessclub.com/resources/icc/timestamp/
   * dgtnix: Does it exist? Home page is here: http://dgtnix.sourceforge.net/
   * chess over XMPP proposal: http://www.xmpp.org/extensions/inbox/chess.html
