@@ -8,10 +8,12 @@
   * Detailed UCI specifications: http://download.shredderchess.com/div/uci.zip
   * Example of UCI usage: http://wbec-ridderkerk.nl/html/UCIProtocol.html
   * CECP/XBoard specifications: http://www.gnu.org/software/xboard/engine-intf.html
+  * CECP/XBoard new spec: http://hgm.nubati.net/CECP.html
   * CECP protocol implementation: http://www.open-aurec.com/wbforum/viewtopic.php?f=24&t=51739
   * FICS: http://freechess.org/Help/AllFiles.html
   * FICS bot howto (simple): http://blog.mekk.waw.pl/archives/7-How-to-write-a-FICS-bot-part-I.html
-  * ICS: TODO
+  * ICC outut formats: http://www6.chessclub.com/resources/icc/formats/
+  * ICC timestamp: http://www6.chessclub.com/resources/icc/timestamp/
   * dgtnix: Does it exist? Home page is here: http://dgtnix.sourceforge.net/
   * chess over XMPP proposal: http://www.xmpp.org/extensions/inbox/chess.html
 
