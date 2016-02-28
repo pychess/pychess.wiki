@@ -1,0 +1,1 @@
+After googlecode is closed the migrated issue tracker references are all dead, but the old Hg repo and issues (before GitHub migration) are saved on https://bitbucket.org/gbtami/pychess
