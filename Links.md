@@ -27,6 +27,7 @@
   * EPD specifications: http://www.saremba.de/chessgml/standards/pgn/pgn-complete.htm#c16.2
   * PGC (Binary representation): http://www.saremba.de/chessgml/standards/pgn/pgn-complete.htm#c20.
   * PGN enhancement: http://www.enpassant.dk/chess/palview/enhancedpgn.htm
+  * Polyglot book format specifications: http://hardy.uhasselt.be/Toga/book_format.html
   * Polyglot book format specifications (with variants extension): http://hgm.nubati.net/book_format.html
 
 # On Chess Programming
