@@ -1,5 +1,7 @@
 Links to download chess engines. (Thanks for glChess peoples to create many debian packages).
 
+Ron Murawski's more comprehensive list: http://computer-chess.org/doku.php?id=computer_chess:wiki:lists:chess_engine_list
+
 | **Chess Engine** | **Debian/Ubuntu** | **Redhat/Fedora** | **SUSE/openSUSE** |
 |:-----------------|:------------------|:------------------|:------------------|
 | [Amy](http://www.tgreiner.net/?page_id=5) | [Download](http://sourceforge.net/project/showfiles.php?group_id=6348&package_id=192781) |                   |                   |
