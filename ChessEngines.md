@@ -16,7 +16,7 @@ Ron Murawski's more comprehensive list: http://computer-chess.org/doku.php?id=co
 | [Glaurung](http://www.glaurungchess.com) | apt-get install glaurung |                   |                   |
 | [GNUchess](http://www.gnu.org/software/chess) | apt-get install gnuchess gnuchess-book | yum install gnuchess | zypper install gnuchess |
 | [Hoichess](http://www.hoicher.de/hoichess) | apt-get install hoichess |                   |                   |
-| [Komodo](http://komodochess.com) | [Download](http://komodochess.com/pub/Komodo5.zip) | [Download](http://komodochess.com/pub/Komodo5.zip) |                   |
+| [Komodo](http://komodochess.com) | [Download](http://komodochess.com/pub/) | [Download](http://komodochess.com/pub/) |                   |
 | [Phalanx](http://phalanx.sourceforge.net) | apt-get install phalanx |                   |                   |
 | [Ivanhoe](http://www.chesslogik.com) | [Download](http://users.telenet.be/chesslogik/ivanhoe.htm) |                   |                   |
 | [Robbolito](http://www.chesslogik.com) | [Download](http://users.telenet.be/chesslogik/robbolito.htm) |                   |                   |
