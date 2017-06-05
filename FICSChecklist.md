@@ -27,7 +27,7 @@ X is done. % is not.
     People list
           X Show
           X Autupdate
-          % Follow
+          X Follow
           X Show info on players (click: 'start private chat' w/ player selected in Player List tab.
             Will be better when we implement profiles and have rating/strength graphs)
           X Challenge players
