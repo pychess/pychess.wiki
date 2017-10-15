@@ -12,6 +12,7 @@ Ron Murawski's more comprehensive list: http://computer-chess.org/doku.php?id=co
 | [Critter](http://sourceforge.net/projects/critterchess/) | [Download](http://www.vlasak.biz/critter/) |                   |                   |
 | [Diablo](http://www.geocities.com/prewarski/) | [Download](http://sourceforge.net/project/showfiles.php?group_id=6348&package_id=210129) |                   |                   |
 | [Faile](http://faile.sourceforge.net) | [Download](http://sourceforge.net/project/showfiles.php?group_id=6348&package_id=192753) |                   |                   |
+| [Fairymax](http://home.hccnet.nl/h.g.muller/CVfairy.html) | apt-get install fairymax |                   |                   |
 | [Fruit](http://wbec-ridderkerk.nl/html/details/Fruit.html) | apt-get install fruit |                   |                   |
 | [Gaviota](https://sites.google.com/site/gaviotachessengine/) | [Download](https://sites.google.com/site/gaviotachessengine/Home/releases) |                   |                   |
 | [Glaurung](http://www.glaurungchess.com) | apt-get install glaurung |                   |                   |
