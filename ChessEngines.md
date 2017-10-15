@@ -8,7 +8,7 @@ Ron Murawski's more comprehensive list: http://computer-chess.org/doku.php?id=co
 | [Amundsen](http://www.bergbomconsulting.se/chess/) | [Download](http://www.bergbomconsulting.se/chess/) |                   |                   |
 | [Andscacs](http://www.andscacs.com/en/en_index.html) | [Download](http://www.andscacs.com/en/en_index.html) |                   |                   |
 | [Boochess](http://wiki.bowron.us/index.php/BCE) | [Download](http://sourceforge.net/project/showfiles.php?group_id=6348&package_id=223944) |                   |                   |
-| [Crafty](http://craftychess.com/) | apt-get install crafty |                   | zypper install crafty |
+| [Crafty](http://craftychess.com/) | apt-get install crafty crafty-book-medium|                   | zypper install crafty |
 | [Critter](http://sourceforge.net/projects/critterchess/) | [Download](http://www.vlasak.biz/critter/) |                   |                   |
 | [Diablo](http://www.geocities.com/prewarski/) | [Download](http://sourceforge.net/project/showfiles.php?group_id=6348&package_id=210129) |                   |                   |
 | [Faile](http://faile.sourceforge.net) | [Download](http://sourceforge.net/project/showfiles.php?group_id=6348&package_id=192753) |                   |                   |
