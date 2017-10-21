@@ -7,6 +7,7 @@
 
   * Detailed UCI specifications: http://download.shredderchess.com/div/uci.zip
   * Example of UCI usage: https://marcelk.net/chess/uci.html
+  * USI specification: https://web.archive.org/web/20150326001450/http://www.glaurungchess.com/shogi/usi.html
   * CECP/XBoard specifications: http://www.gnu.org/software/xboard/engine-intf.html
   * CECP/XBoard new spec: http://hgm.nubati.net/CECP.html
   * CECP protocol implementation: http://www.open-aurec.com/wbforum/viewtopic.php?f=24&t=51739
