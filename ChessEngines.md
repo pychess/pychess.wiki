@@ -37,7 +37,7 @@ This engine reaches the highest rankings in the world (#7) and may be used also 
 
 # Crafty
 
-This strong engine (#35) is no more supported but is still available in many Linux repositories. It is able to play very quickly.
+This strong engine (#35) is no more developed but is still available in many Linux repositories. It is able to play very quickly.
 
 - Tested version : 22.1
 - Download :
@@ -49,7 +49,7 @@ This strong engine (#35) is no more supported but is still available in many Lin
 
 # Critter
 
-This strong engine (#12) is no more supported but may still be used as an analyzer.
+This strong engine (#12) is no more developed but may still be used as an analyzer.
 
 - Tested version : 1.6a
 - Homepage : [English](http://www.vlasak.biz/critter/)
@@ -122,7 +122,7 @@ This very technical engine (#291) plays many chess variants defined by a simple 
 
 # Sjeng
 
-This unsupported engine has the ability to play some chess variants.
+This engine has the ability to play some chess variants.
 
 - Tested version : 11.2
 - Homepage : [English](https://www.sjeng.org/indexold.html)
@@ -144,7 +144,7 @@ The strongest engine in the world (#1) is used to validate your played games. It
 	- [Windows](https://stockfishchess.org/download/)
 - Known limitations :
 	- A bit slow to find a first move.
-	- No support for chess variants.
+	- No support for the chess variants.
 
 
 # Stockfish with multi-variants
