@@ -15,7 +15,8 @@
   * FICS bot howto (simple): http://blog.mekk.waw.pl/archives/7-How-to-write-a-FICS-bot-part-I.html
   * ICC output formats: http://www6.chessclub.com/resources/icc/formats/
   * ICC timestamp: http://www6.chessclub.com/resources/icc/timestamp/
-  * Lichess: https://github.com/ornicar/lila/tree/master/doc/mobile
+  * lichess.org: https://lichess.org/api
+  * chess.com: https://www.chess.com/news/view/published-data-api
   * dgtnix: Does it exist? Home page is here: http://dgtnix.sourceforge.net/
   * chess over XMPP proposal: http://www.xmpp.org/extensions/inbox/chess.html
 
