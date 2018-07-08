@@ -1,12 +1,12 @@
 ## Introdution
-This page intents to help people translating PyChess for their native language through a service named [Transifex](https://www.transifex.net/).
+This page intents to help people translating PyChess for their native language through a service named [Transifex](https://www.transifex.com/).
 
 ## Getting started
-Pychess page in Transifex is this https://www.transifex.net/projects/p/pychess/. In this page you can see the status of current translations.
+Pychess page in Transifex is this https://www.transifex.com/projects/p/pychess/. In this page you can see the status of current translations.
 
-To start translating, you'll need a Transifex account. Go to https://www.transifex.net/accounts/signin/?next=/home/
+To start translating, you'll need a Transifex account. Go to https://www.transifex.com/accounts/signin/?next=/home/
 
-For more information you can make a [Transifex Tour](https://www.transifex.net/tour/).
+For more information you can make a [Transifex Tour](https://www.transifex.com/tour/).
 
 ## Upload your offline translate into Transifex
 Transifex has an easy to use web interface for translatin strings, but if you've done a translation offline in another aplication, like poedit, you can upload its contents to Transifex, with the command line [transifex client.](http://pypi.python.org/pypi/transifex-client/)
