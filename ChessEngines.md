@@ -31,6 +31,7 @@ This engine reaches the highest rankings in the world (#7) and may be used also 
 - Homepage : [English](http://www.andscacs.com/en/en_index.html), [Catalan](http://www.andscacs.com)
 - Download :
 	- [Linux & Windows](http://www.andscacs.com/en/en_index.html)
+        - [Source](http://www.andscacs.com/downloads/andscacs921src.zip)
 - Known limitations :
 	- The 32-bit version plays invalid moves.
 
