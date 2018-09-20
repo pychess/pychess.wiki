@@ -37,3 +37,4 @@
 | http://ubuntuperonista.blogspot.com/ | http://ubuntuperonista.blogspot.com/2011/07/pychess-el-ajedrez-peronista.html | spanish  |
 | http://www.techrepublic.com/ | http://www.techrepublic.com/blog/opensource/my-four-favorite-graphical-chess-clients-for-linux/2944 | english  |
 | http://pwnedthegameofchess.com/ | http://pwnedthegameofchess.com/pgn/ | english  |
+| http://www.raspberry-pi-geek.com | http://www.raspberry-pi-geek.com/Archive/2016/20/PyChess-A-chess-program-for-your-Rasp-Pi | english |
