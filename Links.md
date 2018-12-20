@@ -2,6 +2,7 @@
   * The F.I.D.E. Laws of Chess: http://www.fide.com/fide/handbook.html?id=171&view=article
   * Fischer Random: http://en.wikipedia.org/wiki/Fischer_Random_Chess
   * Variants: http://hgm.nubati.net/rules/index.html
+  * Sittuyin: https://vdocuments.net/how-to-play-myanmar-traditional-chess-eng-book-1.html
 
 # Protocols
 
