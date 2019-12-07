@@ -7,7 +7,7 @@
 # Protocols
 
   * Detailed UCI specifications: http://download.shredderchess.com/div/uci.zip
-  * Example of UCI usage: https://marcelk.net/chess/uci.html
+  * Example of UCI usage: http://wbec-ridderkerk.nl/html/UCIProtocol.html
   * USI specification: http://hgm.nubati.net/usi.html
   * UCCI specification: http://www.xqbase.com/protocol/cchess_ucci.htm
   * CECP/XBoard specifications: http://www.gnu.org/software/xboard/engine-intf.html
