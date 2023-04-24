@@ -2,7 +2,7 @@
 This page intents to help people translating PyChess for their native language through a service named [Transifex](https://www.transifex.com/).
 
 ## Getting started
-Pychess page in Transifex is this https://www.transifex.com/projects/p/pychess/. In this page you can see the status of current translations.
+Pychess page in Transifex is this https://app.transifex.com/gbtami/pychess/. In this page you can see the status of current translations.
 
 To start translating, you'll need a Transifex account. Go to https://www.transifex.com/accounts/signin/?next=/home/
 
