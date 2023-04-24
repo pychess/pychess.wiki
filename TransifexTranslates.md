@@ -6,7 +6,7 @@ Pychess page in Transifex is this https://app.transifex.com/gbtami/pychess/. In 
 
 To start translating, you'll need a Transifex account. Go to https://app.transifex.com/signin/
 
-For more information you can make a [Transifex Tour](https://www.transifex.com/tour/).
+For more information you can make a [Transifex Tour](https://app.transifex.com/tour/).
 
 ## Upload your offline translate into Transifex
 Transifex has an easy to use web interface for translatin strings, but if you've done a translation offline in another aplication, like poedit, you can upload its contents to Transifex, with the command line [transifex client.](http://pypi.python.org/pypi/transifex-client/)
